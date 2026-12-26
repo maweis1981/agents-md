@@ -678,3 +678,22 @@ For the full chapter — Chief of Staff / Executor / Judge contracts,
 5-layer validation stack, worktree lifecycle, anti-patterns,
 minimum viable implementation — see
 [`docs/agent-teams.md`](./docs/agent-teams.md).
+
+---
+
+## 21. Delegating big tasks
+
+- Every repository MUST have one command that decides "done":
+  `.agents/verify.sh`. Exit 0 means done.
+- A Stop hook MUST run it in Claude Code and Codex. After three failed
+  attempts the agent stops and reports `NOT VERIFIED`.
+- Agents MUST NOT weaken, skip or delete a check to make it pass.
+- A task SHOULD state outcome, limits and proof rather than steps. The
+  agent asks what would change the design before it plans.
+- The final report MUST say what was run, what was not checked, which
+  decisions the agent made alone, and which change is hardest to undo.
+- Paths that must never change MUST be protected by a permission rule or
+  a hook, not by prose.
+
+For setup, the shared hook and its known limits, see
+[`docs/delegation.md`](./docs/delegation.md).

@@ -100,6 +100,8 @@ already run commitlint via Husky.
 10. **Event-driven, not polling.** Scale-to-zero is the default posture.
 11. **Issues are the work record.** Start only Ready work, keep Project
     status truthful, link PRs, and require human authority for new commitments.
+12. **One command decides "done".** A hook runs it in Claude Code and Codex
+    ([`docs/delegation.md`](./docs/delegation.md)).
 
 The full ruleset, including rationale and examples, lives in
 [`STANDARDS.md`](./STANDARDS.md). The operational GitHub workflow is available

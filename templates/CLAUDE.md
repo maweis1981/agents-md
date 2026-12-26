@@ -51,6 +51,16 @@ rules below on every change. Hard rules are non-negotiable.
 - **Preview deploy**: <e.g. automatic on PR via Vercel>.
 - **Production deploy**: <e.g. on merge to `main`>.
 
+## Big tasks
+
+- `.agents/verify.sh` decides whether work is done. Run it before you
+  report; a Stop hook runs it too. Never weaken it to make it pass.
+- Before planning: restate the task as outcome, limits and proof, read
+  the code, then ask only what would change the design.
+- After three failed attempts, stop. Start the report with `NOT VERIFIED`.
+- Report what you ran, what you did not check, decisions you made alone,
+  and the change that is hardest to undo.
+
 ## Pre-push checklist (run through every time)
 
 - [ ] Branch is `ai/<feature>`.

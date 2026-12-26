@@ -39,3 +39,6 @@ jobs:
 
       - name: Internal links
         run: ./scripts/check-links.sh
+
+      - name: Big-task harness
+        run: ./scripts/test-harness.sh

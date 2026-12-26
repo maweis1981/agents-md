@@ -616,3 +616,21 @@ Agent 团队的回报出现在至少满足三条时：
 完整章节（Chief of Staff / Executor / Judge 契约、5 层验证栈、
 worktree 生命周期、反模式、最小可用实现）见
 [`docs/agent-teams.zh-CN.md`](./docs/agent-teams.zh-CN.md)。
+
+---
+
+## 21. 把大任务交给 Agent
+
+- 每个仓库**必须**有一条判定"做完"的命令：`.agents/verify.sh`。
+  退出码 0 才算做完。
+- Claude Code 和 Codex 里都**必须**由 Stop hook 运行它。失败三次后，
+  Agent 停下并写明 `NOT VERIFIED`。
+- Agent **禁止**为了通过而放松、跳过或删除检查。
+- 任务**应该**写结果、边界和证明，而不是步骤。Agent 做计划前，先问
+  那些会改变设计的问题。
+- 最后的汇报**必须**写明：跑了什么、没检查什么、自己做了哪些决定、
+  哪处改动最难撤回。
+- 绝对不能改的路径，**必须**用权限规则或 hook 保护，不能只靠文字。
+
+安装方法、共用的 hook 和已知限制见
+[`docs/delegation.zh-CN.md`](./docs/delegation.zh-CN.md)。

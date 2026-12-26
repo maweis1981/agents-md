@@ -79,6 +79,14 @@ follow them when editing it.
   follow [`docs/ci-cd.md`](./docs/ci-cd.md) — `pull_request` only,
   preview deploys only.
 
+## Big tasks and "done"
+
+- `.agents/verify.sh` decides whether work in this repo is done
+  (bilingual pairs, links, hook tests). A Stop hook runs it in Claude Code
+  and Codex. Never weaken it to make it pass.
+- Report what you ran, what you did not check, and decisions you made
+  alone. Rules: [`docs/delegation.md`](./docs/delegation.md).
+
 ## Quick recap of the standards you yourself must follow
 
 1. **High-frequency edits, low-frequency commits.**

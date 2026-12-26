@@ -37,6 +37,7 @@ available in English and 简体中文.
 | Topic | English | 中文 |
 | --- | --- | --- |
 | Agent behavior constraints | [`agent-behavior.md`](./agent-behavior.md) | [`agent-behavior.zh-CN.md`](./agent-behavior.zh-CN.md) |
+| Delegating big tasks | [`delegation.md`](./delegation.md) | [`delegation.zh-CN.md`](./delegation.zh-CN.md) |
 | Pre-push checklist | [`checklist.md`](./checklist.md) | [`checklist.zh-CN.md`](./checklist.zh-CN.md) |
 
 ## Applied

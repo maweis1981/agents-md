@@ -10,6 +10,8 @@ for downstream projects.
 | [`lint-branch-name.sh`](./lint-branch-name.sh) | Branch names against the `ai/<feature>` convention. |
 | [`check-bilingual.sh`](./check-bilingual.sh) | Every English doc has a matching `*.zh-CN.md` (and vice versa). |
 | [`check-links.sh`](./check-links.sh) | Every relative `*.md` link in the repo resolves. |
+| [`install-harness.sh`](./install-harness.sh) | Not a check: installs the big-task harness ([`docs/delegation.md`](../docs/delegation.md)) into another repository. |
+| [`test-harness.sh`](./test-harness.sh) | The hook and installer do what `docs/delegation.md` says. |
 
 ## Run them all
 
