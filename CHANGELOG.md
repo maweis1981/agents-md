@@ -37,6 +37,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `STANDARDS.md` §17.3 (+ zh-CN) — cross-ref to the new cross-model
   judge section.
 - `docs/README.md` — new "Orchestration (multi-agent)" section.
+- `docs/delegation.md` (+ zh-CN) and `STANDARDS.md` §21 — delegating big
+  tasks: one `.agents/verify.sh` per repository decides "done", and one
+  Stop hook enforces it in both Claude Code and Codex.
+- `templates/harness/`, `scripts/install-harness.sh` and the
+  `ai-native-big-tasks` skill install it. This repository uses it too.
 
 ### Added
 

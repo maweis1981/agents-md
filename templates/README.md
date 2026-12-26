@@ -14,6 +14,7 @@ Drop-in files for downstream projects that want to adopt the
 | [`.commitlintrc.json`](./.commitlintrc.json) | Repo root | `@commitlint/cli` config enforcing the agents-md commit rules. |
 | [`CODEOWNERS`](./CODEOWNERS) | Repo root (or `.github/CODEOWNERS`) | Routes review to the right team for high-blast-radius paths. |
 | [`claude-settings.json`](./claude-settings.json) | `.claude/settings.json` | Claude Code project settings template (illustrative — verify syntax with your Claude Code version). |
+| [`harness/`](./harness/) | Installed by [`scripts/install-harness.sh`](../scripts/install-harness.sh) | One "done" command, enforced by a Stop hook in Claude Code and Codex. See [`docs/delegation.md`](../docs/delegation.md). |
 
 ## Quick install
 

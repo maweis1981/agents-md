@@ -94,6 +94,8 @@ git submodule add https://github.com/maweis1981/agents-md docs/agents-md
 10. **事件驱动，禁止 polling。** 默认 scale-to-zero。
 11. **Issue 是工作记录。** 只开始 Ready 工作，保持 Project 状态真实，
     关联 PR，新的交付承诺必须获得人工授权。
+12. **"做完"由一条命令判定。** Claude Code 和 Codex 里都由 hook 运行
+    （[`docs/delegation.zh-CN.md`](./docs/delegation.zh-CN.md)）。
 
 完整规则、动机与示例见 [`STANDARDS.zh-CN.md`](./STANDARDS.zh-CN.md)。
 GitHub 操作工作流见

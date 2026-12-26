@@ -1,0 +1,1 @@
+../../templates/harness/verify-on-stop.sh

@@ -18,6 +18,7 @@ convention) will autoload a skill when the conditions in its
 | [`ai-native-ci-cd`](./ai-native-ci-cd/) | An agent is editing GitHub Actions or any CI workflow file. |
 | [`ai-native-database`](./ai-native-database/) | An agent is editing schema, migrations, or DB connection code. |
 | [`ai-native-agent-behavior`](./ai-native-agent-behavior/) | Any time the agent is about to generate new code. |
+| [`ai-native-big-tasks`](./ai-native-big-tasks/) | A task is bigger than one obvious edit, or will run unwatched. |
 
 ## Install
 
@@ -42,6 +43,8 @@ cp -r path/to/agents-md/skills/ai-native-git-workflow ~/.claude/skills/
 ```bash
 cp -r path/to/agents-md/skills/* .claude/skills/
 ```
+
+Codex reads the same format from `.agents/skills/` in the repository.
 
 ## Skill format
 

@@ -47,6 +47,14 @@ Canonical rules are in [section 19 of `STANDARDS.md`](./STANDARDS.md#19-github-i
 
 ---
 
+## Big tasks and "done"
+
+- `.agents/verify.sh` decides whether work in this repo is done
+  (bilingual pairs, links, hook tests). A Stop hook runs it in Claude Code
+  and Codex. Never weaken it to make it pass.
+- Report what you ran, what you did not check, and decisions you made
+  alone. Rules: [`docs/delegation.md`](./docs/delegation.md).
+
 ## Where things live
 
 | Path | Purpose |
